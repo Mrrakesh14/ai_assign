@@ -1,0 +1,4 @@
+The conveyor motor breaker keeps tripping and there is a burning smell.
+Slight vibration from the pump bearing on line 2.
+Pressure sensor reading jumps between 2 and 9 bar.
+The machine in bay 4 is acting strange.
